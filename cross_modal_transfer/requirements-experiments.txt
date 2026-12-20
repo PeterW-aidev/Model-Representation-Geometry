@@ -1,0 +1,10 @@
+# Indicative dependencies only; historical versions have not been reconstructed.
+numpy
+scipy
+scikit-learn
+matplotlib
+torch
+transformers
+datasets
+torchvision
+Pillow

@@ -1,0 +1,29 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# Private model and feature artifacts
+models/
+checkpoints/
+feature_cache/
+cache/
+data/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+# Generated research artifacts
+results/
+figures/
+outputs/
+*.log
+# Local editor state
+.vscode/
+.idea/
+.DS_Store
